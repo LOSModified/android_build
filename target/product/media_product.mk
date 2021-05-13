@@ -27,8 +27,6 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/base_product.mk)
 # See tools/filelistdiff/README.md for more details.
 #
 # LINT.IfChange
-PRODUCT_PACKAGES += \
-    webview \
 
 # Allowlist for packages included in media_product.mk
 PRODUCT_PACKAGES += preinstalled-packages-media-product.xml

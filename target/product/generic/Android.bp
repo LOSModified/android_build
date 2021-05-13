@@ -448,7 +448,6 @@ android_filesystem_defaults {
         ///////////////////////////////////////////
         // media_product
         ///////////////////////////////////////////
-        "webview",
         "preinstalled-packages-media-product.xml",
 
         // AUDIO
@@ -841,11 +840,9 @@ system_image_defaults {
         common: {
             deps: [
                 "BackupRestoreConfirmation", // base_system
-                "BasicDreams", // handheld_system
                 "BlockedNumberProvider", // handheld_system
                 "BluetoothMidiService", // handheld_system
                 "BookmarkProvider", // handheld_system
-                "BuiltInPrintService", // handheld_system
                 "CalendarProvider", // handheld_system
                 "CallLogBackup", // telephony_system
                 "CameraExtensionsProxy", // handheld_system
@@ -893,7 +890,6 @@ system_image_defaults {
                 "Stk", // generic_system
                 "Tag", // generic_system
                 "TeleService", // handheld_system
-                "Traceur", // handheld_system
                 "UserDictionaryProvider", // handheld_system
                 "VpnDialogs", // handheld_system
                 "WallpaperBackup", // base_system

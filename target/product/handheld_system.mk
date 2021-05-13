@@ -40,11 +40,9 @@ $(call inherit-product-if-exists, frameworks/webview/chromium/chromium.mk)
 # LINT.IfChange
 PRODUCT_PACKAGES += \
     android.software.window_magnification.prebuilt.xml \
-    BasicDreams \
     BlockedNumberProvider \
     BluetoothMidiService \
     BookmarkProvider \
-    BuiltInPrintService \
     CalendarProvider \
     cameraserver \
     CameraExtensionsProxy \
@@ -138,9 +136,5 @@ else
 endif
 
 PRODUCT_PACKAGES += framework-audio_effects.xml
-
-# Traceur for debug only
-PRODUCT_PACKAGES_ENG += \
-    Traceur
 
 # LINT.ThenChange(/target/product/generic/Android.bp)
