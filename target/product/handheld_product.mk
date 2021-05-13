@@ -25,18 +25,14 @@ PRODUCT_PACKAGES += \
     Contacts \
     DeskClock \
     preinstalled-packages-platform-handheld-product.xml \
-    QuickSearchBox \
     SettingsIntelligence \
     frameworks-base-overlays
 
 ifeq ($(LINEAGE_BUILD),)
 PRODUCT_PACKAGES += \
-    Browser2 \
     Calendar \
     Camera2 \
-    Gallery2 \
-    LatinIME \
-    Music
+    Gallery2
 endif
 
 PRODUCT_PACKAGES_DEBUG += \
